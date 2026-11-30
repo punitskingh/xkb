@@ -1,0 +1,71 @@
+keymaps 0-2,4-6,8-9,12
+# First Row
+keycode 1  = Escape	nul
+keycode 2  = one	exclam
+keycode 3  = two	at
+keycode 4  = three	numbersign
+keycode 5  = four	dollar
+keycode 6  = five	percent
+keycode 7  = six	asciicircum
+keycode 8  = seven	ampersand
+keycode 9  = eight	asterisk
+keycode 10 = nine	colon
+keycode 11 = zero	semicolon
+keycode 14 = BackSpace
+
+# Second Row
+keycode 15 = Tab	Backtab
+alt keycode 15 = Meta_Tab
+keycode 16 = q		Q
+keycode 17 = d		D
+keycode 18 = r		R
+keycode 19 = w		W
+keycode 20 = b		B
+keycode 21 = j		J
+keycode 22 = f		F
+keycode 23 = u		U
+keycode 24 = p		P
+keycode 25 = parenleft	parenright
+
+# Fifth Row, second from right and right keys
+keycode 26 = bracketleft	bracketleft
+keycode 27 = braceleft  	braceright
+
+# Second Row Enter key
+keycode 28 = Return
+
+# Fifth Row, left key
+keycode 29 = Control
+
+# Third Row
+keycode 30 = a		A
+keycode 31 = s		S
+keycode 32 = h		H
+keycode 33 = t		T
+keycode 34 = m		M
+keycode 35 = y		Y
+keycode 36 = n		N
+keycode 37 = e		E
+keycode 38 = o		O
+keycode 39 = i	        I
+
+# Fifth Row, third from right
+keycode 40 = apostrophe	quotedbl
+
+# Fourth Row
+keycode 42 = Shift
+keycode 44 = z		Z
+keycode 45 = x		X
+keycode 46 = c		C
+keycode 47 = g		G
+keycode 48 = v		V
+keycode 49 = k		K
+keycode 50 = l		L
+keycode 51 = comma	less
+keycode 52 = period	greater
+keycode 53 = slash	question
+
+# Fifth Row, left of space bar, and space bar
+keycode 56 = Alt
+keycode 57 = space
+
