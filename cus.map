@@ -1,5 +1,6 @@
-keymaps 0-2,4-6,8-9,12
 strings as usual
+include "linux-keys-bare"
+keymaps 0-2,4-5,8-9,12
 
 # First Row
 keycode 1  = Escape	nul	nul	nul	nul	Meta_Escape
@@ -19,15 +20,15 @@ keycode 14 = BackSpace
 keycode 15 = Tab	Backtab	nul	nul	nul	nul	Meta_Tab
 alt keycode 15 = Meta_Tab
 keycode 16 = q		Q	nul	Control_q
-keycode 17 = d		D	nul	Control_w
-keycode 18 = r		R	nul	Control_e
-keycode 19 = w		W	nul	Control_r
-keycode 20 = b		B	nul	Control_t
-keycode 21 = j		J	nul	Control_y
-keycode 22 = f		F	nul	Control_u
-keycode 23 = u		U	nul	Control_i
-keycode 24 = p		P	nul	Control_o
-keycode 25 = braceleft	braceright	nul	Control_p
+keycode 17 = d		D	nul	Control_d
+keycode 18 = r		R	nul	Control_r
+keycode 19 = w		W	nul	Control_w
+keycode 20 = b		B	nul	Control_b
+keycode 21 = j		J	nul	Control_j
+keycode 22 = f		F	nul	Control_f
+keycode 23 = u		U	nul	Control_u
+keycode 24 = p		P	nul	Control_p
+keycode 25 = braceleft	braceleft	nul	nul	nul	nul	Meta_braceleft
 
 # Fifth Row, second from right and right keys
 keycode 26 = bracketleft	bracketleft	nul	nul	nul	Meta_bracketleft
@@ -42,16 +43,16 @@ keycode 29 = Control
 # Third Row
 keycode 30 = a		A	nul	Control_a
 keycode 31 = s		S	nul	Control_s
-keycode 32 = h		H	nul	Control_d
-keycode 33 = t		T	nul	Control_f
-keycode 34 = m		M	nul	Control_g
-keycode 35 = y		Y	nul	Control_h
-keycode 36 = n		N	nul	Control_j
-keycode 37 = e		E	nul	Control_k
-keycode 38 = o		O	nul	Control_l
-keycode 39 = i	        I	nul	nul	nul	Meta_semicolon
+keycode 32 = h		H	nul	Control_h
+keycode 33 = t		T	nul	Control_t
+keycode 34 = m		M	nul	Control_m
+keycode 35 = y		Y	nul	Control_y
+keycode 36 = n		N	nul	Control_n
+keycode 37 = e		E	nul	Control_e
+keycode 38 = o		O	nul	Control_o
+keycode 39 = i	        I	nul	Control_i
 
-# Fifth Row, third from right
+# fifth Row, third from right
 keycode 40 = apostrophe	quotedbl	nul	nul	nul	Meta_apostrophe
 
 # Fourth Row
@@ -59,51 +60,15 @@ keycode 42 = Shift
 keycode 44 = z		Z	nul	Control_z
 keycode 45 = x		X	nul	Control_x
 keycode 46 = c		C	nul	Control_c
-keycode 47 = g		G	nul	Control_v
-keycode 48 = v		V	nul	Control_b
-keycode 49 = k		K	nul	Control_n
-keycode 50 = l		L	nul	Control_m
+keycode 47 = g		G	nul	Control_g
+keycode 48 = v		V	nul	Control_v
+keycode 49 = k		K	nul	Control_k
+keycode 50 = l		L	nul	Control_l
 keycode 51 = comma	less	nul	nul	nul	Meta_comma	Meta_less
 keycode 52 = period	greater	nul	nul	nul	Meta_period	Meta_greater
 keycode 53 = slash	question	nul	nul	nul		Meta_slash
 
 # Fifth Row, left of space bar, and space bar
+keycode 54 = Shift
 keycode 56 = Alt
 keycode 57 = space	nul	nul	nul	nul	Meta_space
-
-# Pine key with Fn key held in
-#keycode 99 = Prtsc
-
-# Fifth Row, right of space bar
-keycode 100 = AltGr
-
-# Fourth row, third from right with Fn key held in
-keycode 102 = Home
-keycode 103 = Up	nul	nul	nul	nul	KeyboardSignal
-
-# Fifth row, third from right with Fn key held in
-keycode 105 = Left	nul	nul	nul	nul	Decr_Console
-
-# Fifth row, right hand key with Fn key held in
-keycode 106 = Right	nul	nul	nul	nul	Incr_Console
-
-# Fourth row, right hand key with Fn key held in
-keycode 107 = End
-
-# Fifth row, second from right with Fn key held in
-keycode 108 = Down
-
-# Third row, next to enter key with Fn key held in
-keycode 110 = Insert
-
-# First row, right hand side key with Fn key held in
-keycode 111 = Remove	nul	nul	nul	nul	Meta_Delete
-
-# Third row, left hand pine key
-#keycode 125 = LeftMeta
-
-# Fifth row, second from left
-#keycode 464 = Fn
-
-# Top row, first from the left with Fn key held in
-#keycode 465 = Fn_Escape
