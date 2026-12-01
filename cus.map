@@ -28,7 +28,7 @@ keycode 21 = j		J	nul	Control_j
 keycode 22 = f		F	nul	Control_f
 keycode 23 = u		U	nul	Control_u
 keycode 24 = p		P	nul	Control_p
-keycode 25 = braceleft	braceleft	nul	nul	nul	nul	Meta_braceleft
+keycode 25 = parenleft	parenright	nul	nul	nul	nul	Meta_parenleft
 
 # Fifth Row, second from right and right keys
 keycode 26 = bracketleft	bracketleft	nul	nul	nul	Meta_bracketleft
